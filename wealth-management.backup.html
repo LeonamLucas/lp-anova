@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gestão Patrimonial · Anova</title>
+<meta name="description" content="Multi-custódia com research proprietária e remuneração atrelada ao seu resultado. Seu patrimônio continua na sua conta, em 7 instituições no Brasil e nos EUA. Sem rebate, sem spread.">
+<link rel="stylesheet" href="design-system/tokens.css">
+<link rel="stylesheet" href="design-system/components.css">
+<link rel="stylesheet" href="design-system/sections.css">
+<link rel="stylesheet" href="design-system/nav.css">
+<link rel="stylesheet" href="design-system/editorial.css">
+<style>
+  /* ─── PAGE-SPECIFIC ─── */
+  html{scroll-behavior:smooth;}
+  body{background:var(--bg);color:var(--text-1);}
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;}
+  .container{max-width:1180px;margin:0 auto;padding:0 var(--s5);}
+  h1,h2,h3,h4{font-family:var(--font);font-weight:700;letter-spacing:-.025em;line-height:1.05;}
+  h1{font-size:clamp(40px,6.4vw,72px);letter-spacing:-.035em;line-height:1.02;}
+  h2{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.025em;line-height:1.08;}
+  h3{font-size:22px;letter-spacing:-.015em;line-height:1.2;}
+  .lead{font-size:clamp(16px,1.4vw,19px);color:var(--text-2);line-height:1.55;max-width:60ch;}
+  .what-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s8);align-items:center;margin-top:var(--s6);}
+  @media(max-width:880px){.what-grid{grid-template-columns:1fr;}}
+  .what-visual{border-radius:var(--r-xl);overflow:hidden;background:var(--bg-alt);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:var(--s5);}
+  .what-visual img{max-width:80%;max-height:100%;object-fit:contain;}
+  .feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3) var(--s6);margin-top:var(--s6);}
+  @media(max-width:680px){.feat-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body data-page="wealth-management">
+
+<!-- ═══ CHAPTER RAIL (editorial TOC) ═══ -->
+<nav class="chapter-rail" aria-label="Índice editorial">
+  <a href="#problema" class="chapter-rail-item"><span class="chapter-rail-label">01 · Problema</span></a>
+  <a href="#virada" class="chapter-rail-item"><span class="chapter-rail-label">02 · Como cuidamos</span></a>
+  <a href="#alinhamento" class="chapter-rail-item"><span class="chapter-rail-label">03 · Alinhamento</span></a>
+  <a href="#comparacao" class="chapter-rail-item"><span class="chapter-rail-label">04 · Comparação</span></a>
+  <a href="#nao-e-fundo" class="chapter-rail-item"><span class="chapter-rail-label">05 · Não é fundo</span></a>
+  <a href="#para-quem" class="chapter-rail-item"><span class="chapter-rail-label">06 · Para quem</span></a>
+  <a href="#recebe" class="chapter-rail-item"><span class="chapter-rail-label">07 · O que recebe</span></a>
+  <a href="#faq" class="chapter-rail-item"><span class="chapter-rail-label">08 · Dúvidas</span></a>
+  <a href="#cta" class="chapter-rail-item"><span class="chapter-rail-label">09 · Conversar</span></a>
+</nav>
+
+<div id="anova-nav"></div>
+<noscript>
+  <nav style="padding:16px;background:#F8F8F8;border-bottom:1px solid #CCC;font-family:sans-serif;font-size:13px;">
+    <a href="Landing Page.html" style="margin-right:16px;">Anova OS</a>
+    <a href="wealth-management.html" style="margin-right:16px;">Gestão Patrimonial</a>
+    <a href="wealth-hubs.html" style="margin-right:16px;">Wealth Hubs</a>
+    <a href="life-invest.html" style="margin-right:16px;">Life Invest</a>
+    <a href="orquestrador.html" style="margin-right:16px;">Orquestrador</a>
+    <a href="credito.html" style="margin-right:16px;">Crédito</a>
+    <a href="research.html">Research</a>
+  </nav>
+</noscript>
+
+<!-- ═══ HERO · WHY ═══ -->
+<header class="hero" data-era="golden-why">
+  <div class="hero-bp"></div>
+  <div class="container hero-grid">
+    <div data-reveal="up">
+      <span class="eyebrow">00 · Gestão Patrimonial</span>
+      <h1><strong>Seu</strong> patrimônio merece uma estrutura cujo incentivo é o seu resultado.</h1>
+      <p class="hero-sub">Operamos o modelo das famílias ultra-ricas — multi-custódia, research proprietária, remuneração atrelada à sua performance — sem o preço, a fricção e o conflito de interesse do private banking tradicional. Seu dinheiro continua na sua conta, nas instituições que você escolher. Nós só ganhamos quando a sua carteira ganha.</p>
+      <div class="hero-cta">
+        <a href="#cta" class="btn btn-primary btn-lg">Falar com um especialista <span class="arr">→</span></a>
+        <a href="#alinhamento" class="btn btn-outline btn-lg">Ver modelo de cobrança</a>
+      </div>
+      <div class="hero-meta">
+        <span>Multi-custódia BR + EUA</span>
+        <span>Sem rebate, sem spread</span>
+        <span>Remuneração atrelada ao resultado</span>
+      </div>
+    </div>
+    <div class="hero-visual" data-reveal="left" data-delay="2">
+      <div class="img-slot"></div>
+      <span class="hero-tag">Gestão patrimonial</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ PROOF BAR ═══ -->
+<section class="proof">
+  <div class="container">
+    <div class="proof-grid">
+      <div data-reveal="up">
+        <div class="proof-num"><span data-count="2" data-prefix="R$">R$0</span><sub>Bi</sub></div>
+        <div class="proof-label">Patrimônio sob operação multibanco</div>
+      </div>
+      <div data-reveal="up" data-delay="1">
+        <div class="proof-num"><span data-count="8">0</span><sub>anos</sub></div>
+        <div class="proof-label">Operação no mercado regulado</div>
+      </div>
+      <div data-reveal="up" data-delay="2">
+        <div class="proof-num"><span data-count="7">0</span><sub>instituições</sub></div>
+        <div class="proof-label">BTG, XP, Avenue, Safra, BTG Global, XP Int, IB</div>
+      </div>
+      <div data-reveal="up" data-delay="3">
+        <div class="proof-num">0<sub>spread</sub></div>
+        <div class="proof-label">Zero rebate na prateleira. Você recebe a taxa cheia.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROBLEMA · stakes do Porque ═══ -->
+<section id="problema" class="section section-alt" data-chapter-num="01">
+  <div class="container">
+    <span class="eyebrow" data-reveal>01 · Problema estrutural</span>
+    <div data-reveal="up" style="max-width:72ch;">
+        <h2 style="margin-top:var(--s4);"><strong>Quem</strong> te atende hoje é remunerado pelo quê?</h2>
+        <p class="lead" style="margin-top:var(--s5);">Assessor, banker, consultor, casa de análise, butique, family office tradicional — quase todos são remunerados pela comissão do produto que vendem, não pelo resultado que geram para você. O modelo é legal. É comum. É o padrão do mercado brasileiro. E é o mesmo modelo que faz a prateleira favorecer o produto que paga mais rebate — não o que se alinha ao seu perfil.</p>
+        <p class="lead" style="margin-top:var(--s4);">Se você tem tempo de mercado, já percebeu: às vezes o melhor conselho é o que não chega até você. <strong>Essa assimetria não é moral — é estrutural.</strong> Só desaparece quando muda a estrutura de remuneração, não quando troca a cara do assessor. Foi para reescrever essa estrutura que nasceu <a href="Landing Page.html">o Anova OS</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VIRADA · Como cuidamos ═══ -->
+<section id="virada" class="section" data-chapter-num="02">
+  <div class="container">
+    <span class="eyebrow" data-reveal>02 · Como operamos a sua gestão</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:28ch;"><strong>O mesmo</strong> modelo das famílias ultra-ricas. Sem o preço. Sem a fricção.</h2>
+    <p class="lead" data-reveal="up" data-delay="1" style="margin-top:var(--s5);">O dinheiro permanece na sua conta, nas instituições que você escolher. Nós operamos a alocação — com research proprietária por trás de cada decisão — rebalanceamos conforme o mercado muda e atendemos pelo WhatsApp, o canal que você já usa. A mesma sofisticação que uma família UHNW acessa no private banking internacional, agora sem spread, sem rebate e sem produto empurrado. <strong>R$ 2 Bi já operam assim hoje.</strong></p>
+    <p class="lead" data-reveal="up" data-delay="2" style="margin-top:var(--s4);max-width:62ch;">Você recebe <strong>consolidação patrimonial</strong> (visão unificada de todos os seus ativos, custódia por custódia, numa única tela), <strong>diagnóstico de perfil</strong>, <strong>carteira sob medida com research proprietária</strong>, <strong>execução em real e dólar</strong> e <strong>crédito multibanco</strong> — tudo operado pela mesma estrutura, com a mesma equipe e a mesma lógica de remuneração.</p>
+
+    <div class="partners-block" data-reveal="up" style="margin-top:var(--s6);">
+      <div class="media-label" style="text-align:left;">Seu dinheiro nas instituições que você escolher</div>
+      <div class="partners-list">
+        <div class="partner">BTG Pactual</div>
+        <div class="partner">XP</div>
+        <div class="partner">Avenue</div>
+        <div class="partner">Safra</div>
+        <div class="partner">BTG Global</div>
+        <div class="partner">XP Internacional</div>
+        <div class="partner">Interactive Brokers</div>
+      </div>
+    </div>
+
+    <div class="how-grid" style="margin-top:var(--s7);grid-template-columns:repeat(5,1fr);">
+      <article class="how-step" data-reveal="up">
+        <div class="how-num">PARA VOCÊ · 01</div>
+        <h3>Consolidação patrimonial</h3>
+        <p>Todos os seus ativos, em todas as instituições, num painel único via Open Finance. O dinheiro continua na sua conta — nós organizamos a visão e a decisão.</p>
+      </article>
+      <article class="how-step" data-reveal="up" data-delay="1">
+        <div class="how-num">PARA VOCÊ · 02</div>
+        <h3>Diagnóstico de perfil</h3>
+        <p>Entendemos seu patrimônio, objetivos, horizonte e tolerância real ao risco — não a que cabe em formulário de dez perguntas.</p>
+      </article>
+      <article class="how-step" data-reveal="up" data-delay="2">
+        <div class="how-num">PARA VOCÊ · 03</div>
+        <h3>Carteira com fundamento</h3>
+        <p>Alocação sob medida, com as teses ativas da <a href="research.html">nossa casa de análise</a> por trás. Cada decisão carrega argumento — você não precisa confiar, pode verificar.</p>
+      </article>
+      <article class="how-step" data-reveal="up" data-delay="3">
+        <div class="how-num">PARA VOCÊ · 04</div>
+        <h3>Execução em real e dólar</h3>
+        <p>Câmbio, carteiras dolarizadas e prateleira completa, sem spread de assessor. Rebalanceamento contínuo, relatório com fundamento e acesso direto ao time de gestão.</p>
+      </article>
+      <article class="how-step" data-reveal="up" data-delay="4">
+        <div class="how-num">PARA VOCÊ · 05</div>
+        <h3>Crédito multibanco</h3>
+        <p>Quando precisar de financiamento, consórcio, seguro ou empréstimo, nós colocamos <a href="credito.html">80+ instituições cotando</a> lado a lado. Sem comissão por produto. Operado pela mesma estrutura que cuida da sua carteira.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ALINHAMENTO DE INTERESSE ═══ -->
+<section id="alinhamento" class="section section-dark" data-chapter-num="03">
+  <div class="container">
+    <span class="eyebrow" data-reveal>03 · Alinhamento de interesse</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:24ch;color:var(--white);"><strong>Nós</strong> só ganhamos quando você ganha.</h2>
+    <p class="lead" data-reveal="up" data-delay="1" style="margin-top:var(--s5);max-width:60ch;">No mercado tradicional, quem recomenda também vende. Isso cria um conflito silencioso: o produto que chega até você raramente é o melhor para você — é o que paga a maior comissão para quem está do outro lado. Aqui, o contrato é diferente.</p>
+
+    <div class="align-grid">
+      <div class="align-left">
+        <ul class="align-list">
+          <li>
+            <div class="align-label">Taxa de administração</div>
+            <div class="align-text">Percentual anual sobre o patrimônio, pré-acordado com o especialista que te atende. Descontado em frações diárias — sem surpresa no extrato, sem cobrança escondida.</div>
+          </li>
+          <li>
+            <div class="align-label">Taxa de performance</div>
+            <div class="align-text">Só incide se a sua carteira superar o benchmark no período. Uma parte do ganho excedente vira a nossa remuneração. Se não superar, não cobramos performance.</div>
+          </li>
+          <li>
+            <div class="align-label">Zero spread na prateleira</div>
+            <div class="align-text">Se uma operação paga 14% no mercado, você recebe 14%. Não 13,5%. Nosso ganho não está na diferença — está no resultado.</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="align-card">
+        <div class="align-card-head">
+          <span class="align-card-eyebrow">Modelo de cobrança</span>
+          <span class="align-card-ts">perf → só sobre alpha</span>
+        </div>
+
+        <svg class="align-chart" viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="alpha-fill" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF" stop-opacity=".22"/>
+              <stop offset="1" stop-color="#FFFFFF" stop-opacity=".03"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Plot area: x 80→520 , y 60→300 -->
+          <!-- Grid -->
+          <g stroke="rgba(255,255,255,.06)" stroke-width="1">
+            <line x1="80"  y1="60"  x2="520" y2="60"/>
+            <line x1="80"  y1="140" x2="520" y2="140"/>
+            <line x1="80"  y1="220" x2="520" y2="220"/>
+            <line x1="80"  y1="300" x2="520" y2="300"/>
+          </g>
+
+          <!-- Axes -->
+          <line x1="80"  y1="60"  x2="80"  y2="300" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
+          <line x1="80"  y1="300" x2="520" y2="300" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
+
+          <!-- Y ticks -->
+          <g font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,.45)">
+            <text x="72" y="64" text-anchor="end">+20%</text>
+            <text x="72" y="144" text-anchor="end">+10%</text>
+            <text x="72" y="224" text-anchor="end">+5%</text>
+            <text x="72" y="304" text-anchor="end">0%</text>
+          </g>
+
+          <!-- X ticks -->
+          <g font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,.45)">
+            <text x="80"  y="320" text-anchor="middle">T0</text>
+            <text x="190" y="320" text-anchor="middle">Q1</text>
+            <text x="300" y="320" text-anchor="middle">Q2</text>
+            <text x="410" y="320" text-anchor="middle">Q3</text>
+            <text x="520" y="320" text-anchor="middle">Q4</text>
+          </g>
+
+          <!-- Alpha fill: between carteira (top) and benchmark (bottom) -->
+          <path d="M 80 300 C 190 276, 300 220, 520 90 L 520 220 C 300 260, 190 288, 80 300 Z"
+                fill="url(#alpha-fill)"/>
+
+          <!-- Benchmark (dashed) -->
+          <path d="M 80 300 C 190 288, 300 260, 520 220"
+                fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+          <!-- Sua carteira (solid) -->
+          <path d="M 80 300 C 190 276, 300 220, 520 90"
+                fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+
+          <!-- End points -->
+          <circle cx="520" cy="90"  r="4" fill="#FFFFFF"/>
+          <circle cx="520" cy="220" r="3.5" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>
+
+          <!-- Inline legend dots above plot -->
+          <g font-family="SF Pro Display, system-ui, sans-serif" font-size="11" fill="rgba(255,255,255,.85)">
+            <rect x="92" y="36" width="10" height="2" fill="#FFFFFF"/>
+            <text x="110" y="40">Sua carteira</text>
+            <rect x="200" y="36" width="10" height="2" fill="rgba(255,255,255,.55)"/>
+            <rect x="203" y="36" width="4" height="2" fill="#0A0A0A"/>
+            <text x="218" y="40" fill="rgba(255,255,255,.65)">Benchmark (CDI / IBOV)</text>
+          </g>
+
+          <!-- Alpha callout (centered inside fill area) -->
+          <g>
+            <text x="300" y="200" text-anchor="middle" font-family="SF Pro Display, system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" letter-spacing=".04em">ALPHA</text>
+            <text x="300" y="220" text-anchor="middle" font-family="SF Pro Display, system-ui, sans-serif" font-size="11" fill="rgba(255,255,255,.75)">ganho acima do benchmark</text>
+            <text x="300" y="236" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,.5)" letter-spacing=".08em">· só aqui a Anova cobra performance ·</text>
+          </g>
+
+          <!-- Right bracket measuring the gap -->
+          <g stroke="rgba(255,255,255,.7)" stroke-width="1.25">
+            <line x1="536" y1="90"  x2="536" y2="220"/>
+            <line x1="530" y1="90"  x2="542" y2="90"/>
+            <line x1="530" y1="220" x2="542" y2="220"/>
+          </g>
+        </svg>
+
+        <div class="align-legend">
+          <div><span class="dot dot--solid"></span>Sua carteira</div>
+          <div><span class="dot dot--dash"></span>Benchmark</div>
+          <div><span class="dot dot--fill"></span>Alpha — base da performance</div>
+        </div>
+
+        <p class="align-foot">Se a carteira não superar o benchmark, não há alpha — e não há taxa de performance. Gráfico ilustrativo; não representa rentabilidade passada nem promessa futura.</p>
+      </div>
+    </div>
+
+    <p class="problem-quote" style="margin-top:var(--s7);color:var(--silver);">Nosso incentivo é o mesmo que o seu: <strong style="color:var(--white);">fazer a sua carteira crescer</strong>.</p>
+  </div>
+</section>
+
+<!-- ═══ COMPARAÇÃO ESTRUTURAL ═══ -->
+<section id="comparacao" class="section" data-chapter-num="04">
+  <div class="container">
+    <span class="eyebrow" data-reveal>04 · Comparação estrutural</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:28ch;"><strong>O que muda</strong> quando a estrutura é honesta?</h2>
+    <p class="lead" data-reveal="up" data-delay="1" style="margin-top:var(--s5);max-width:60ch;">Três critérios. É onde o seu patrimônio cresce — ou vaza em silêncio.</p>
+
+    <div style="margin-top:var(--s7);display:flex;flex-direction:column;gap:var(--s5);">
+
+      <!-- Card 1 Multi-custódia -->
+      <article style="background:var(--bg-alt);border-radius:var(--r-2xl);padding:var(--s7) var(--s6);">
+        <div style="font-size:11px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s3);">Critério 01</div>
+        <h3 style="font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--text-1);margin-bottom:var(--s5);">Multi-custódia</h3>
+
+        <div style="display:grid;grid-template-columns:repeat(3,1fr) 1.4fr;gap:var(--s4);align-items:stretch;">
+          <div style="padding:var(--s4) 0;">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Assessoria tradicional</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Uma instituição</div>
+          </div>
+          <div style="padding:var(--s4) 0;border-left:1px solid var(--border);padding-left:var(--s4);">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Fundo de investimento</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Uma gestora</div>
+          </div>
+          <div style="padding:var(--s4) 0;border-left:1px solid var(--border);padding-left:var(--s4);">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Private banking</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Um banco</div>
+          </div>
+          <div style="background:var(--onyx);color:var(--white);padding:var(--s5) var(--s5);border-radius:var(--r-xl);display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-size:10px;color:var(--silver);font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:var(--s2);">Anova Gestão</div>
+            <div style="font-size:17px;font-weight:700;line-height:1.3;">7 instituições (BR + EUA)</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 Comissão por produto -->
+      <article style="background:var(--bg-alt);border-radius:var(--r-2xl);padding:var(--s7) var(--s6);">
+        <div style="font-size:11px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s3);">Critério 02</div>
+        <h3 style="font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--text-1);margin-bottom:var(--s5);">Comissão por produto</h3>
+
+        <div style="display:grid;grid-template-columns:repeat(3,1fr) 1.4fr;gap:var(--s4);align-items:stretch;">
+          <div style="padding:var(--s4) 0;">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Assessoria tradicional</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Sim (rebate)</div>
+          </div>
+          <div style="padding:var(--s4) 0;border-left:1px solid var(--border);padding-left:var(--s4);">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Fundo de investimento</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Embutida na taxa</div>
+          </div>
+          <div style="padding:var(--s4) 0;border-left:1px solid var(--border);padding-left:var(--s4);">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Private banking</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Sim</div>
+          </div>
+          <div style="background:var(--onyx);color:var(--white);padding:var(--s5) var(--s5);border-radius:var(--r-xl);display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-size:10px;color:var(--silver);font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:var(--s2);">Anova Gestão</div>
+            <div style="font-size:17px;font-weight:700;line-height:1.3;">Zero</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 Alinhamento de interesse -->
+      <article style="background:var(--bg-alt);border-radius:var(--r-2xl);padding:var(--s7) var(--s6);">
+        <div style="font-size:11px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s3);">Critério 03</div>
+        <h3 style="font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--text-1);margin-bottom:var(--s5);">Alinhamento de interesse</h3>
+
+        <div style="display:grid;grid-template-columns:repeat(3,1fr) 1.4fr;gap:var(--s4);align-items:stretch;">
+          <div style="padding:var(--s4) 0;">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Assessoria tradicional</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Comissão por produto</div>
+          </div>
+          <div style="padding:var(--s4) 0;border-left:1px solid var(--border);padding-left:var(--s4);">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Fundo de investimento</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Taxa fixa, independente do resultado</div>
+          </div>
+          <div style="padding:var(--s4) 0;border-left:1px solid var(--border);padding-left:var(--s4);">
+            <div style="font-size:10px;color:var(--text-3);font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:var(--s2);">Private banking</div>
+            <div style="font-size:15px;color:var(--text-2);line-height:1.4;">Comissão por produto</div>
+          </div>
+          <div style="background:var(--onyx);color:var(--white);padding:var(--s5) var(--s5);border-radius:var(--r-xl);display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-size:10px;color:var(--silver);font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:var(--s2);">Anova Gestão</div>
+            <div style="font-size:17px;font-weight:700;line-height:1.3;">Remuneração vinculada à sua performance</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ POR QUE NÃO É FUNDO ═══ -->
+<section id="nao-e-fundo" class="section section-alt" data-chapter-num="05">
+  <div class="container">
+    <span class="eyebrow" data-reveal>05 · Por que não é fundo</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:26ch;"><strong>Carteira</strong> administrada. Não cota de veículo coletivo.</h2>
+    <p class="lead" data-reveal="up" data-delay="1" style="margin-top:var(--s5);max-width:60ch;">A distinção parece técnica — e pesa no bolso ao longo do tempo. Seu dinheiro é tratado como seu dinheiro, com as regras dos ativos que você carrega — não como cota num veículo que impõe restrições coletivas.</p>
+
+    <div class="problem-cards" style="margin-top:var(--s6);">
+      <article class="problem-card" data-reveal="up">
+        <div class="problem-num">LIQUIDEZ</div>
+        <h3>Sem 30, 60 ou 90 dias de resgate.</h3>
+        <p>Fundos tradicionais prendem seu capital em janelas fixas. Carteira administrada opera no ritmo dos próprios ativos — se é líquido, você acessa. O calendário é seu.</p>
+      </article>
+      <article class="problem-card" data-reveal="up" data-delay="1">
+        <div class="problem-num">TRIBUTAÇÃO</div>
+        <h3>Sem come-cotas semestral.</h3>
+        <p>Fundos sofrem come-cotas duas vezes ao ano, antecipando imposto e reduzindo o efeito dos juros compostos. Em carteira administrada, cada ativo paga imposto na hora certa — sem antecipação.</p>
+      </article>
+      <article class="problem-card" data-reveal="up" data-delay="2">
+        <div class="problem-num">CONTROLE</div>
+        <h3>Seu dinheiro continua seu.</h3>
+        <p>Em fundo, você tem cota. Em carteira administrada, você tem os ativos na sua conta, na instituição que você escolheu. A Anova orquestra. A titularidade é sua.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ QUEM É ATENDIDO ═══ -->
+<section id="para-quem" class="section" data-chapter-num="06">
+  <div class="container">
+    <span class="eyebrow" data-reveal>06 · Para quem faz sentido</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:30ch;"><strong>Investidor</strong> que já leu o jogo — e quer estrutura à altura.</h2>
+    <p class="lead" data-reveal="up" data-delay="1" style="margin-top:var(--s5);max-width:62ch;">A Gestão Patrimonial Anova não é para quem está começando. É para quem já tem tempo de mercado, já foi atendido por assessor, banker ou consultor, já leu prospecto, já percebeu o padrão — e hoje busca uma estrutura onde o incentivo de quem atende esteja estruturalmente alinhado ao seu.</p>
+
+    <div class="aud-grid" style="margin-top:var(--s7);">
+      <article class="aud-card" data-reveal="up">
+        <div class="aud-tag">EMPRESÁRIO</div>
+        <h3>Patrimônio consolidado via empresa.</h3>
+        <p>Você construiu patrimônio com o seu negócio. Hoje ele está distribuído entre bancos, corretoras, private banking, talvez posições internacionais. Conhece bem o modelo tradicional de assessoria — e sabe o que é incentivo desalinhado operando no escuro.</p>
+      </article>
+      <article class="aud-card" data-reveal="up" data-delay="1">
+        <div class="aud-tag">PROFISSIONAL LIBERAL</div>
+        <h3>Já atendido por várias pontas.</h3>
+        <p>Médico, advogado, engenheiro, consultor sênior. Renda alta e recorrente, sofisticação construída ao longo dos anos. Já passou por casa de análise, assessoria de corretora e talvez uma butique independente — e percebeu que conselho neutro é artigo raro.</p>
+      </article>
+      <article class="aud-card" data-reveal="up" data-delay="2">
+        <div class="aud-tag">EXECUTIVO / HERDEIRO</div>
+        <h3>Sofisticação técnica, exigência alta.</h3>
+        <p>C-level, sócio de firma, herdeiro de segunda geração ou executivo com bônus relevantes. Entende de mercado o suficiente para desconfiar de simplificação — e hoje busca gestão alinhada ao resultado, não conversa comercial com produto embaixo do braço.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CAPACIDADES ═══ -->
+<section id="recebe" class="section section-alt" data-chapter-num="07">
+  <div class="container">
+    <span class="eyebrow" data-reveal>07 · O que você recebe</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:26ch;"><strong>Clareza,</strong> fundamento e controle. Sem fricção operacional.</h2>
+    <ul class="gallery-feats feat-grid" data-reveal="up" data-delay="1">
+      <li>Multi-custódia real (BTG, XP, Avenue, Safra, IB e outros)</li>
+      <li>Dinheiro sempre na sua conta — nunca em intermediário</li>
+      <li>Carteiras personalizadas + carteiras da <a href="research.html">Anova Research</a></li>
+      <li>Consolidação patrimonial completa via Open Finance</li>
+      <li>Execução de câmbio e carteiras dolarizadas</li>
+      <li>Rebalanceamento contínuo via <a href="life-invest.html">Algoritmo de Alocação</a></li>
+      <li>Liquidez imediata, sem come-cotas</li>
+      <li>Taxa alinhada — só ganhamos quando você ganha</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section id="faq" class="section" data-chapter-num="08">
+  <div class="container">
+    <span class="eyebrow" data-reveal>08 · Perguntas frequentes</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:28ch;"><strong>Dúvidas</strong> que costumamos responder na primeira conversa.</h2>
+
+    <div style="margin-top:var(--s7);display:grid;grid-template-columns:1fr;gap:var(--s3);max-width:820px;">
+      <details style="border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s4) var(--s5);transition:border-color .2s;" onmouseover="this.style.borderColor='var(--text-1)'" onmouseout="this.style.borderColor='var(--border)'">
+        <summary style="cursor:pointer;font-weight:600;font-size:16px;color:var(--text-1);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          <span>Qual o patrimônio mínimo para começar?</span>
+          <span style="font-size:18px;color:var(--text-3);">+</span>
+        </summary>
+        <p style="margin-top:var(--s4);color:var(--text-2);line-height:1.6;">A conversa faz sentido a partir de patrimônios alocáveis relevantes o suficiente para justificar a estrutura multi-custódia. O número exato depende do seu perfil, dos ativos que você já carrega e da complexidade da operação. Preferimos discutir números na proposta, sem filtro automático por faixa.</p>
+      </details>
+
+      <details style="border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s4) var(--s5);transition:border-color .2s;" onmouseover="this.style.borderColor='var(--text-1)'" onmouseout="this.style.borderColor='var(--border)'">
+        <summary style="cursor:pointer;font-weight:600;font-size:16px;color:var(--text-1);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          <span>E se minha carteira não superar o benchmark no período?</span>
+          <span style="font-size:18px;color:var(--text-3);">+</span>
+        </summary>
+        <p style="margin-top:var(--s4);color:var(--text-2);line-height:1.6;">Se não superar, a Anova não cobra taxa de performance naquele período. A taxa de administração — percentual anual pré-acordado com o especialista que te atende — continua incidindo porque cobre o custo operacional da estrutura (research, execução, atendimento). Mas a remuneração variável só existe quando sua carteira gera resultado acima do benchmark combinado.</p>
+      </details>
+
+      <details style="border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s4) var(--s5);transition:border-color .2s;" onmouseover="this.style.borderColor='var(--text-1)'" onmouseout="this.style.borderColor='var(--border)'">
+        <summary style="cursor:pointer;font-weight:600;font-size:16px;color:var(--text-1);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          <span>Como sei que a Anova não tem acesso direto ao meu dinheiro?</span>
+          <span style="font-size:18px;color:var(--text-3);">+</span>
+        </summary>
+        <p style="margin-top:var(--s4);color:var(--text-2);line-height:1.6;">Porque o dinheiro nunca sai da sua conta. Os ativos ficam custodiados nas instituições reguladas que você escolheu (BTG, XP, Avenue, Safra, BTG Global, XP Internacional ou Interactive Brokers). A Anova opera a camada de gestão — escolha de ativos, alocação, acompanhamento — mas titularidade e movimentação permanecem com os parceiros, dentro do marco regulatório do mercado financeiro brasileiro e internacional.</p>
+      </details>
+
+      <details style="border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s4) var(--s5);transition:border-color .2s;" onmouseover="this.style.borderColor='var(--text-1)'" onmouseout="this.style.borderColor='var(--border)'">
+        <summary style="cursor:pointer;font-weight:600;font-size:16px;color:var(--text-1);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          <span>Vocês são regulados?</span>
+          <span style="font-size:18px;color:var(--text-3);">+</span>
+        </summary>
+        <p style="margin-top:var(--s4);color:var(--text-2);line-height:1.6;">A Anova opera a camada de gestão e atendimento. A custódia, a execução e o compliance de cada operação acontecem via parceiros regulados por CVM, BACEN — e, quando aplicável, pelos reguladores das praças internacionais correspondentes. Na primeira conversa, explicamos exatamente qual peça cabe a quem.</p>
+      </details>
+
+      <details style="border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s4) var(--s5);transition:border-color .2s;" onmouseover="this.style.borderColor='var(--text-1)'" onmouseout="this.style.borderColor='var(--border)'">
+        <summary style="cursor:pointer;font-weight:600;font-size:16px;color:var(--text-1);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          <span>Posso sair quando quiser?</span>
+          <span style="font-size:18px;color:var(--text-3);">+</span>
+        </summary>
+        <p style="margin-top:var(--s4);color:var(--text-2);line-height:1.6;">Sim. Não existe lock-up, multa ou janela de resgate. Como os ativos vivem na sua conta, na instituição que você escolheu, a saída é uma decisão sua — e acontece no ritmo dos próprios ativos. A Anova para de orquestrar; a titularidade nunca esteve conosco.</p>
+      </details>
+
+      <details style="border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s4) var(--s5);transition:border-color .2s;" onmouseover="this.style.borderColor='var(--text-1)'" onmouseout="this.style.borderColor='var(--border)'">
+        <summary style="cursor:pointer;font-weight:600;font-size:16px;color:var(--text-1);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          <span>Quanto tempo leva para começar?</span>
+          <span style="font-size:18px;color:var(--text-3);">+</span>
+        </summary>
+        <p style="margin-top:var(--s4);color:var(--text-2);line-height:1.6;">Após a primeira conversa, o diagnóstico leva de alguns dias a uma semana, dependendo de quantas instituições seu patrimônio toca. A proposta de alocação é apresentada em reunião. Com as contas abertas nas instituições escolhidas, o Open Finance consolida a visão em minutos — e a partir daí a operação é contínua.</p>
+      </details>
+    </div>
+
+    <p class="lead" style="margin-top:var(--s6);font-size:14px;color:var(--text-3);max-width:60ch;">Tem uma dúvida que não está aqui? Leve para a primeira conversa — é exatamente para isso que ela existe.</p>
+  </div>
+</section>
+
+<!-- ═══ CTA FINAL ═══ -->
+<section id="cta" class="section section-dark" data-chapter-num="09">
+  <div class="container">
+    <span class="eyebrow" data-reveal>09 · Próximo passo</span>
+    <h2 data-reveal="up" style="margin-top:var(--s4);max-width:24ch;color:var(--white);"><strong>Fale</strong> com um especialista.</h2>
+    <p class="lead" data-reveal="up" data-delay="1" style="margin-top:var(--s5);max-width:60ch;">Conversa consultiva, com diagnóstico do seu patrimônio e uma direção clara. Sem pitch, sem produto na mesa, sem obrigação de seguir. Você sai com clareza — fique ou não fique. Confiança que vira execução.</p>
+    <div style="margin-top:var(--s7);display:flex;gap:var(--s3);flex-wrap:wrap;" data-reveal="up" data-delay="2">
+      <a href="mailto:wealth@anova.com.br" class="btn btn-primary btn-lg">Falar com um especialista <span class="arr">→</span></a>
+      <a href="mailto:wealth@anova.com.br" class="btn btn-outline btn-lg" style="color:var(--white);border-color:var(--white);">Solicitar diagnóstico de alocação</a>
+    </div>
+  </div>
+</section>
+
+<div id="anova-footer"></div>
+
+<script src="js/shell.js" defer></script>
+<script src="js/motion.js" defer></script>
+</body>
+</html>
